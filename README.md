@@ -1,4 +1,4 @@
-# 🚀 OpenWorkspace Backend (NestJS Architecture - Professional)
+# 🚀 OpenWorkspace Backend (NestJS Architecture - Professional) nice
 
 > **Backend completo, modular y de alto rendimiento para OpenWorkspace implementado en NestJS (TypeScript), con documentación interactiva Swagger OpenAPI 3.0, sincronización CRDT Yjs en tiempo real vía WebSockets, almacenamiento S3/MinIO, worker de indexación vectorial en background con `pgvector` y servicio de correo SMTP.**
 
